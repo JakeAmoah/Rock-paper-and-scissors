@@ -23,3 +23,25 @@ function getHumanChoice() {
 const playerScore = 0;
 const computerScore = 0;
 
+function playRound(getComputer, getHuman) {
+if(getComputer.toLowerCase() === "rock" && getHuman === "scissors") {
+    console.log("You lose! Rock beats scisssors");
+}else if(getComputer.toLowerCase() === "scissors" && getHuman === "rock") {
+    console.log("You win!");
+}else if(getComputer.toLowerCase() === "paper" && getHuman === "rock") {
+    console.log("You lose! Paper beats rock");
+}else if(getComputer.toLowerCase() === "rock" && getHuman === "paper") {
+    console.log("You win!");
+}else if(getComputer.toLowerCase() === "scissors" && getHuman === "paper") {
+    console.log("You lose! scissors beats paper");
+}else if(getComputer.toLowerCase() === "paper" && getHuman === "scissors") {
+    console.log("You win!")
+}else {
+    console.log("It's a tie");
+}
+}
+
+const humanSelection = getHumanChoice();
+const computerSelection = getComputerChoice();
+
+playRound(computerSelection, humanSelection);
