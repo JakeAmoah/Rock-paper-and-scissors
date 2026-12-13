@@ -19,4 +19,7 @@ function getHumanChoice() {
     const humanChoice = prompt("rock, paper or scissors?");
     return humanChoice.toLowerCase();
 }
-console.log(getHumanChoice());
+
+const playerScore = 0;
+const computerScore = 0;
+
